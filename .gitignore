@@ -1,0 +1,9 @@
+frontend-vite/node_modules/
+backend/node_modules/
+backend/schema.sql
+
+frontend/.env
+backend/.env
+
+.DS_Store
+Thumbs.db
